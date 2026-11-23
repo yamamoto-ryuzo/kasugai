@@ -1,0 +1,4 @@
+// コンテンツを全幅表示（just-the-docs 既定の $content-width 上限を撤廃）
+.main-content-wrap {
+  max-width: none;
+}
